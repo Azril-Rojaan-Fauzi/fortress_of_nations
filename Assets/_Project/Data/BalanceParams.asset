@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd9b256bcafbfce4a809a4d84ec25545, type: 3}
+  m_Name: BalanceParams
+  m_EditorClassIdentifier: FortressOfNations.Runtime::FortressOfNations.Data.BalanceParams
+  hpScalePerLevel: 0.06
+  damageScalePerLevel: 0.04
+  rewardScalePerLevel: 0.08
+  levelDurationMinutes: 3
+  killEfficiency: 0.9
+  rewardCostMultiplier: 0.4
+  healthyTteMinMinutes: 1.5
+  healthyTteMaxMinutes: 6
+  upgradeEfficiencyThreshold: 1.5
+  threatSpeedCoefficient: 0.1
+  threatBaseSpeed: 2
+  threatBalanceTolerance: 0.15
+  flowZoneMin: 0.9
+  flowZoneMax: 1.15
+  maxArmor: 0.9
+  testingClickDamage: 20

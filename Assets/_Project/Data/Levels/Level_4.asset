@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e80dc8f871baf904baada41e879421b5, type: 3}
+  m_Name: Level_4
+  m_EditorClassIdentifier: FortressOfNations.Runtime::FortressOfNations.Data.LevelConfig
+  levelNumber: 4
+  levelName: Level 4
+  difficultyLabel: Hard
+  description: 
+  previewImage: {fileID: 0}
+  spawnPerMinute: 14
+  scoutRatio: 0.6
+  carrierRatio: 0.15
+  droneRatio: 0.25
+  waveBonus: 30
+  bossBonus: 120
+  waves:
+  - {fileID: 11400000, guid: a1624bdce873f8744815b4546fca8957, type: 2}
+  - {fileID: 11400000, guid: 4487733988045f34e8dd0351822afcc0, type: 2}
+  - {fileID: 11400000, guid: 6c72c3cc396c95e4096d5adb2e972d80, type: 2}
+  hasBoss: 1
+  bossStats: {fileID: 0}

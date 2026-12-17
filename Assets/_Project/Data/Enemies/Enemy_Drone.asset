@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3124a1dc77651ca4a9af796c24abe5a6, type: 3}
+  m_Name: Enemy_Drone
+  m_EditorClassIdentifier: FortressOfNations.Runtime::FortressOfNations.Data.EnemyStats
+  enemyId: drone
+  enemyName: Attack Drone
+  archetype: 2
+  domain: 1
+  icon: {fileID: 21300000, guid: 0d2a70a44f138d84b8c9781530f49f7e, type: 3}
+  maxHp: 80
+  damage: 10
+  speed: 2.5
+  cooldown: 1.5
+  armor: 0.1
+  cost: 28
+  rangeMult: 1.3
+  characteristics: Unit udara lincah yang hanya bisa diserang tower anti-udara.
+  recommendedCounter: 3

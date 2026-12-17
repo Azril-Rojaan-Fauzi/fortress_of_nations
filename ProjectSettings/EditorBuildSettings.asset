@@ -6,8 +6,17 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
+    path: Assets/_Project/Scenes/MainMenu.unity
+    guid: 45e30b279dd41334a8d43ba6a0bceb34
+  - enabled: 1
+    path: Assets/_Project/Scenes/LevelSelect.unity
+    guid: c1185a1cf0ff7d245a58a17930750ac4
+  - enabled: 1
+    path: Assets/_Project/Scenes/Gameplay.unity
+    guid: 3bc93dff3adb1034695fd0ddde048d33
+  - enabled: 1
+    path: Assets/_Project/Scenes/DevPanel.unity
+    guid: 911e23dc420816b4781ee4a1743e0181
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

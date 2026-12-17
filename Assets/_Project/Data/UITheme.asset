@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 443f6bfa5cecbe648bcadccbfc71b851, type: 3}
+  m_Name: UITheme
+  m_EditorClassIdentifier: FortressOfNations.Runtime::FortressOfNations.UI.UITheme
+  backgroundPanel: {r: 0.106, g: 0.141, b: 0.188, a: 1}
+  panelSurface: {r: 0.145, g: 0.192, b: 0.255, a: 0.95}
+  coinReward: {r: 0.949, g: 0.639, b: 0.227, a: 1}
+  playerDefense: {r: 0.29, g: 0.639, b: 0.875, a: 1}
+  dangerHp: {r: 0.839, g: 0.271, b: 0.271, a: 1}
+  textPrimary: {r: 1, g: 1, b: 1, a: 1}
+  textMuted: {r: 0.76, g: 0.81, b: 0.87, a: 1}
+  buttonNormal: {r: 0.2, g: 0.27, b: 0.36, a: 1}
+  buttonHover: {r: 0.29, g: 0.639, b: 0.875, a: 1}
+  buttonPressed: {r: 0.18, g: 0.45, b: 0.66, a: 1}
+  buttonDisabled: {r: 0.15, g: 0.18, b: 0.22, a: 0.6}
