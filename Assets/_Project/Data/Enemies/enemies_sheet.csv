@@ -1,0 +1,4 @@
+enemyId,enemyName,archetype,domain,hp,damage,speed,cooldown,armor,cost,rangeMult,recommendedCounter,characteristics
+scout,Infantry Scout,Scout,Ground,60,6,3.0,1.0,0.05,14,1.0,AntiSwarm,Pasukan darat cepat dalam jumlah banyak. Lemah terhadap AoE (Anti-Kerumunan).
+carrier,Armored Carrier,Carrier,Ground,240,18,1.0,2.0,0.40,115,1.1,AntiArmor,Unit darat berlapis baja tebal (Armor 40%). Lemah terhadap Rail Sniper (Anti-Armor).
+drone,Attack Drone,Drone,Air,80,10,2.5,1.5,0.10,28,1.3,AntiAir,Unit udara lincah yang hanya bisa diserang tower anti-udara.
